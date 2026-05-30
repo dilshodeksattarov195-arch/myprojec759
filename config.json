@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoicesave",
+        "uuid": 6916767,
+        "checksum": "6861r"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "production"
+    }
+}
